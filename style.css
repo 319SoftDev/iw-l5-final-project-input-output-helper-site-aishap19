@@ -1,0 +1,129 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.icon{
+    position: absolute;
+}
+.container {
+    background-color: #c1d3d8;
+    height: 100vh;
+    /* border: 5px solid red; */
+    width: 100vw;
+}
+.box{
+    padding-block: 5rem;
+    display: flex;
+    width: 100%;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+}
+h1{
+    font-size: larger;
+    font-family:'Courier New', Courier, monospace;
+    margin-top: 5px;
+    margin-left: 15px;
+    padding-top: 0%;
+    
+}
+
+#dumbbell{
+    width: 115px;
+    margin-left: 10px;
+    padding: 4%;
+}
+
+/* .exerciseType{
+    width: 330px;
+    height: 25px;
+    background-color:#F5F5F5;
+    margin: auto;
+    margin-top: -100px;
+    border-radius: 10px;
+    padding: 10px;
+    border: 2px black solid;
+} */
+
+p{
+    color:#B3B3B3 ;
+}
+
+
+
+.inputbox{
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    border: 2px;
+    align-items: center;
+    justify-content: center;
+    gap:5px;
+    width: 100%;
+
+}
+/* exercise text box */
+input[type=text] , select {
+    max-width: 50%;
+    width: 40%;
+    padding: 12px;
+    
+    
+    /* display: inline-block; */
+    border: 1px solid black;
+    border-radius: 10px;
+    /* box-sizing: border-box; */
+}
+
+input[type=submit] {
+    width: 4rem;
+    background-color: #B3B3B3;
+    color:black;
+    padding: 12px 0px;
+    margin: 0px 0px;
+    border: 1px solid black;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 80%;
+}
+
+input[type=submit]:hover {
+    background-color: #797474;
+}
+
+/* DROP DOWN */
+.dropdownBox {
+    display: flex;
+    margin-left: auto ;
+    margin-right: auto ;
+    border: 2px;
+    align-items: center;
+    justify-content: center;
+    /* gap:5px; */
+    width: 25rem;
+   
+    
+
+}
+
+.hidden {
+    display:none;
+}
+
+#workOut {
+    background-color:#F5F5F5 ;
+    width: 550px;
+    height: 500px;
+    border-radius: 20px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+ul{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    list-style-position: inside;
+    align-items: center;
+    font-size:x-large;
+    line-height:3.5em ;
+}
