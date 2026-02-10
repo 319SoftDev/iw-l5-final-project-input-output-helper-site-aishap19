@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="icon">
+            <h1>Fitness Plan</h1>
+            <img id="dumbbell" src="dumbbell.png" alt="dumbbell">
+        </div>
+
+        <div class="box">
+            
+                <!-- <p>Exercise Type</p> -->
+            <div class="inputbox">    
+                <input type="text" id="exercise" placeholder="Exercise Type">
+                <input id="submit" type="submit" value="Submit">
+            </div> 
+        
+        <!-- DROP DOWN BOX -->
+            <div class="buddy">
+                <!-- LEGS -->
+                <div  id="leg" class="dropdownBox hidden" >
+                    <select name="legs" id="group1">
+                        <option value="muscleGroup">(Muscle Group)</option>
+                        <option value="Quads">Quads</option>
+                        <option value="Glutes">Glutes</option>
+                        <option value="Hamstrings">Hamstrings</option>
+                        <option value="FullLeg">Full Leg</option>
+                    </select>
+                </div>
+                <!-- CHEST -->
+                <div id="chest" class="dropdownBox chestDd hidden" >
+                    <select name="chest" id="group2">
+                        <option value="muscleGroup">(Muscle Group)</option>
+                        <option value="upper">Upper Chest</option>
+                        <option value="middle">Middle Chest</option>
+                        <option value="lower">Lower Chest</option>
+                        <option value="full">Full Chest</option>
+                    </select>
+                </div>
+                <!--ARMS-->
+                <div id="arms" class="dropdownBox hidden armsBd" >
+                    <select name="arms" id="group3">
+                        <option value="muscleGroup">(Muscle Group)</option>
+                        <option value="biceps">Biceps</option>
+                        <option value="triceps">Triceps</option>
+                        <option value="fullarm">Full Arms</option>
+                    </select>
+                </div>
+                <!-- UPPER BODY -->
+                <div id="upperBody" class="dropdownBox backDd hidden" >
+                    <select name="upperBody" id="group4">
+                        <option value="muscleGroup">(Muscle Group)</option>
+                        <option value="back">Back</option>
+                        <option value="shoulders">Shoulders</option>
+                        <option value="fullup">Full Upper Body</option>
+                    </select>
+                </div>
+            </div>
+
+        <!-- WORKOUT POPUP -->
+         <div id="workOut"  class="hidden">
+            <!-- QUADS -->
+            <div id="quads" class="muscle quads hidden" >
+                <ul>
+                    <li>Quad Extension - 3 sets 12 reps</li>
+                    
+                    <li>Goblet Squats - 3 sets 12 reps </li>
+                    
+                    <li>Leg press (Low foot placement) - 3 sets 12 reps</li>
+                    
+                    <li>Walking Lunges - 4 sets 12 reps</li>
+                    
+                </ul>
+            </div>
+            <!-- GLUTES -->
+            <div id="glutes" class="muscle glutes hidden">
+                <ul>
+                    <li>Hip Thrust  - 3 sets  12reps</li>
+                    <li>Cable kick backs  - 3 sets 15 reps</li>
+                    <li>Bulgarian Split Squats - 3 sets 12 reps</li>
+                    <li>RDLS - 4 sets 12 reps</li>
+                </ul>
+            </div>
+            <!-- HAMSTRINGS -->
+            <div id="hamstrings" class="muscle hamstrings hidden">
+                <ul>
+                    <li> Seated Leg  Curl  - 3 sets  12reps</li>
+                    <li>Laying Leg Curl  - 3 sets 15 reps</li>
+                    <li> RDLS - 3 sets 12 reps</li>
+                    <li>Good Mornings - 4 sets 12 reps</li>
+                </ul>
+            </div>
+            <!-- FULL LEG -->
+            <div id="fullLeg" class="muscle fullLeg hidden">
+                <ul>
+                    <li> Hip Thrust  - 4 sets  12reps</li>
+                    <li>Sumo Squats  - 3 sets 15 reps</li>
+                    <li>RDLS - 3 sets 12 reps</li>
+                    <li>Squats on Smith  - 4 sets 12 reps</li>
+                    <li>Leg Press - 3 sets 15 reps</li>
+                    <li>Abductors - 3 sets 15 reps </li>
+                </ul>
+            </div>
+            <!-- UPPER CHEST -->
+            <div id="upper" class="muscle upper hidden">
+                <ul>
+                    <li>Incline Dumbbell Press- 3 sets  12reps</li>
+                    <li>Cable Flyes - 4 sets 12 reps</li>
+                    <li>Chest Press Machine - 3 sets 12 reps</li>
+                    <li>Bench Press - 4 sets 12 reps</li>
+                </ul>
+            </div>
+            <!-- MIDDLE CHEST -->
+            <div id="middle" class="muscle middle hidden">
+                <ul>
+                    <li>Cable Crossover- 4 sets  12reps</li>
+                    <li>Hex Presses - 3 sets 10 reps</li>
+                    <li>Flat Dumbbell Press - 3 sets 12 reps </li>
+                    <li>Diamond Push Up - 4 sets 12 reps</li>
+                </ul>
+            </div>
+            <!-- LOWER CHEST -->
+            <div id="lower" class="muscle lower hidden">
+                <ul>
+                    <li>Decline Bench Press- 3 sets  12reps</li>
+                    <li>Chest Dips - 4 sets 12 reps</li>
+                    <li>High To Low Cable Flyes - 3 sets 12 reps</li>
+                </ul>
+            </div>
+            <!-- FULL CHEST -->
+            <div id="full" class="muscle full hidden">
+                <ul>
+                    <li>Incline Bench Press- 4 sets  8-12reps</li>
+                    <li>Seated Chest Press - 3 sets 10 reps</li>
+                    <li>Chest Press Machine - 3 sets 12 reps </li>
+                    <li>Assisted Dips - 4 sets 12 reps</li>
+                </ul>
+            </div>
+            <!-- BICEPS -->
+            <div id="biceps" class="muscle biceps hidden">
+                <ul>
+                    <li>Standing Dumbbell Curls- 3 sets  12reps</li>
+                    <li>Hammer Curls - 3 sets 12 reps</li>
+                    <li>Dumbbell Preacher Curls  - 3 sets 12 reps</li>
+                    <li>Incline Dumbbell Curl - 3 sets 12 reps</li>
+                </ul>
+            </div>
+            <!-- TRICEPS -->
+            <div id="triceps" class="muscle triceps hidden">
+                <ul>
+                    <li>Cable Push Down- 4 sets  12 reps</li>
+                    <li>Skull Crusher - 3 sets 12 reps</li>
+                    <li>Cable Over- Head With V Bar - 3 sets 12 reps</li>
+                    <li>Dips - 4 sets 12 reps</li>
+                </ul>
+            </div>
+            <!-- FULL ARM -->
+            <div id="fullarm" class="muscle fullarm hidden">
+                <ul>
+                    <li>Dumbbell Curls - 3 sets  12reps</li>
+                    <li>Hammer Curls - 3 sets 12 reps</li>
+                    <li>Triceps Extensions - 4 sets 12 reps</li>
+                    <li>Skull Crushers- 4 sets 12 reps</li>
+                </ul>
+            </div>
+            <!-- BACK -->
+            <div id="back" class="muscle back hidden">
+                <ul>
+                    <li>Cable Pullovers - 3 sets  12reps</li>
+                    <li>Hyper Extensions - 4 sets 15 reps</li>
+                    <li>Cable Rows - 3 sets 12 reps</li>
+                    <li>Wide Grip Pull- 4 sets 12 reps</li>
+                </ul>
+            </div> 
+            <!-- SHOULDERS -->
+            <div id="shoulders" class="muscle shoulders hidden">
+                <ul>
+                    <li>Lateral Raise - 3 sets  12reps</li>
+                    <li>Military Press - 3 sets 12 reps</li>
+                    <li>Upright Row - 3 sets 12 reps</li>
+                    <li>Revers Peck Deck- 3 sets 12 reps</li>
+                </ul>
+            </div>
+            <!-- FULL AMRS -->
+            <div id="fullup" class="muscle fullup hidden">
+                <ul>
+                    <li>Cable Pullovers - 3 sets  12reps</li>
+                    <li>Hyper Extensions - 4 sets 15 reps</li>
+                    <li>Wide Grip Pull- 3 sets 12 reps</li>
+                    <li>Lateral Raise- 3 sets 12 reps</li>
+                    <li>Military Press - 3 sets 12 reps</li>
+                    <li>Revers Peck Deck- 3 sets 12 reps</li>
+                </ul>
+            </div>
+
+            
+         </div>
+        </div>
+    </div>
+    
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
